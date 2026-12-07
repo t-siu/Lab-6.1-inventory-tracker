@@ -1,18 +1,19 @@
 export class Product {
-    sku: string;
-    name: string;
-    price: number;
+  private sku: string;
+  public name: string;
+  public price: number;
 
-    constructor(sku: string, name: string, price: number) {
-        this.sku = sku;
-        this.name = name;
-        this.price = price;
-    }
-    displayDetails(): string {
-        return `SKU: ${this.sku} | Name: ${this.name} | Base Price: $${this.price.toFixed(2)}`;
-    }
+  constructor(sku: string, name: string, price: number) {
+    this.sku = sku;
+    this.name = name;
+    this.price = price;
+  }
 
-    getPriceWithTax(): number {
-        return this.price;
-    }
+  public displayDetails(): string {
+    return `SKU: ${this.sku} | Name: ${this.name} | Base Price: $${this.price.toFixed(2)}`;
+  }
+
+  public getPriceWithTax(): number {
+    return this.price;
+  }
 }
